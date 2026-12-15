@@ -15,7 +15,9 @@ Alongside my academic studies, I actively contribute to research and development
 **Thesis:** *Çok Modelli Ajan Hatlarında Zorluk Temelli Yönlendirme (Routing) ve Anlamsal Önbellekleme ile Gecikme-Maliyet Optimizasyonu*
 (Latency–Cost Optimization in Multi-Model Agent Pipelines via Difficulty-Based Routing and Semantic Caching)
 
-Accepted into the **SAYZEK** research program; experiments run on the **EVREN** national AI infrastructure.
+> **What is SAYZEK?** *Savunma Sanayii Yapay Zekâ Yetenek Kümelenmesi* (Defense Industry AI Talent Cluster) is a project of the Presidency of Defense Industries (SSB) that brings academia, industry and end users together around AI capabilities for the defense sector. Its **Academic Thesis Program (SAYZEK-ATP)**, run with the Council of Higher Education (YÖK), supports student theses built around real defense-industry needs, with mentors from defense companies.
+
+Selected for the **SAYZEK-ATP 2026–2027** cohort; experiments run on the **EVREN** national AI infrastructure.
 
 - Building a **difficulty classifier and router** trained on Turkish data that sends easy agent steps to a small open-source model and hard steps to a large model.
 - Designing a **confidence-threshold cascade** that escalates to the large model when the small model is unsure.

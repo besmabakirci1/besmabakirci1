@@ -29,12 +29,16 @@ Selected for the **SAYZEK-ATP 2026–2027** cohort; experiments run on the **EVR
 
 **Research Paper:** *An Inventory-Aware Hybrid Framework for Binary Vulnerability Decisions from CVE Product-Version Descriptions*
 
+> **What is ISC Türkiye?** The *International Conference on Information Security and Cryptology* (Uluslararası Bilgi Güvenliği ve Kriptoloji Konferansı) is Türkiye's long-running annual academic conference on information security and cryptography, organized by the Information Security Association (Bilgi Güvenliği Derneği) together with universities and public institutions. Recent proceedings are published in IEEE Xplore.
+
 - Co-authored and presented a research paper at the **19th International Conference on Information Security and Cryptology (ISC Türkiye 2026)**.
 - Developed a hybrid framework combining **BiLSTM-CRF-based entity extraction, regular expressions, fuzzy matching, and deterministic version rules**.
 - Focused on determining whether published CVE vulnerabilities affect specific software products and versions within organizational asset inventories.
 - Worked on dataset preparation, model evaluation, experimental validation, and technical documentation.
 
 ### 📩 TÜBİTAK 2209-A | Secure Mail Automation System
+
+> **What is TÜBİTAK 2209-A?** The *University Students Research Projects Support Program* (Üniversite Öğrencileri Araştırma Projeleri Destekleme Programı) of TÜBİTAK BİDEB funds research projects proposed by undergraduate students under an academic advisor, for up to 12 months, to give students hands-on research and project management experience.
 
 Developing a **privacy-focused email automation system** that integrates local large language models with secure software engineering principles.
 

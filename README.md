@@ -2,6 +2,8 @@
 
 ### Computer Engineering Student | AI & Cybersecurity Research | Software Development
 
+![Profile views](https://komarev.com/ghpvc/?username=besmabakirci1&label=Profile%20views&color=0e75b6&style=flat)
+
 I'm a Computer Engineering student at **OSTİM Technical University**, interested in the intersection of **artificial intelligence, cybersecurity, and secure software engineering**.
 
 My work focuses on developing practical solutions to real-world security challenges through software development, machine learning, automation, and applied research.

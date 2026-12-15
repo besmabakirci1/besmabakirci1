@@ -47,7 +47,7 @@ Developing a **privacy-focused email automation system** that integrates local l
 - Investigating intelligent automation while considering data security and confidentiality.
 - Working on research methodology, system implementation, and evaluation.
 
-## <img src="assets/laptop.svg" height="24" alt="laptop"> Professional Experience & Projects
+## <img src="assets/laptop.svg" height="24" alt="laptop"> Extra Projects
 
 ### <img src="assets/roket.svg" height="24" alt="rocket"> TEKNOFEST 2025 Rocket Team | Finalist
 

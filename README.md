@@ -88,4 +88,4 @@ Developing a personal library and reading-tracking application designed to suppo
 
 I enjoy turning research questions into working systems, and I care not only about **how a technology works, but how reliably, securely and responsibly it can be applied**. Always open to research collaborations in AI, cybersecurity and software engineering.
 
-*Still learning, still experimenting, always curious.* <img src="assets/ordek.svg" height="20" alt="duck"> **Peace!** <img src="assets/kalp.svg" height="18" alt="heart">
+*Still learning, still experimenting, always curious.* <img src="assets/ordek.svg" height="20" alt="duck"> **Peace!** <img src="assets/baris.svg" height="20" alt="peace sign">

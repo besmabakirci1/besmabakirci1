@@ -12,6 +12,19 @@ Alongside my academic studies, I actively contribute to research and development
 
 ## 🔬 Research & Academic Work
 
+### 🦆 SAYZEK | Difficulty-Aware LLM Routing & Semantic Caching
+
+**Thesis:** *Çok Modelli Ajan Hatlarında Zorluk Temelli Yönlendirme (Routing) ve Anlamsal Önbellekleme ile Gecikme-Maliyet Optimizasyonu*
+(Latency–Cost Optimization in Multi-Model Agent Pipelines via Difficulty-Based Routing and Semantic Caching)
+
+Accepted into the **SAYZEK** research program; experiments run on the **EVREN** national AI infrastructure.
+
+- Building a **difficulty classifier and router** trained on Turkish data that sends easy agent steps to a small open-source model and hard steps to a large model.
+- Designing a **confidence-threshold cascade** that escalates to the large model when the small model is unsure.
+- Developing a **Turkish morphology-aware semantic cache** and measuring hit rate together with false hits.
+- Evaluating accuracy, **mean/P95 latency**, token cost and cache hit rate; producing a cost–accuracy **Pareto analysis** and a budget-aware configuration mode.
+- Completed a literature review of **153 papers** with a research-gap analysis, surveyed open Turkish datasets, and ran a pilot experiment with five LLMs on a Turkish benchmark.
+
 ### 🛡️ AI-Assisted Vulnerability Analysis | ISC Türkiye 2026
 
 **Research Paper:** *An Inventory-Aware Hybrid Framework for Binary Vulnerability Decisions from CVE Product-Version Descriptions*

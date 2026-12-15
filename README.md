@@ -1,4 +1,4 @@
-# Hi there, I'm Besma Bakırcı! •ᴗ•
+# Hi there, I'm Besma Bakırcı! <img src="assets/ordek.svg" height="34" alt="pixel duck">
 
 ### Computer Engineering Student | AI & Cybersecurity Research | Software Development
 
